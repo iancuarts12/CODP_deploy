@@ -1,0 +1,6 @@
+# Ignore all uploaded documents
+*
+!.gitignore
+!README.md
+!templates/
+!templates/**
